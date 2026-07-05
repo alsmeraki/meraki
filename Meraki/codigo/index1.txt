@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible"
+          content="IE=edge">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MERAKI CAKE'S | Hecho con el Alma</title>
+
+    <meta name="description"
+          content="Meraki Cake's crea tortas personalizadas, desayunos corporativos y experiencias dulces hechas con pasión.">
+
+    <meta name="keywords"
+          content="Meraki Cakes, Tortas, Catering, Desayunos, Eventos">
+
+    <meta name="author"
+          content="Meraki Cake's">
+
+    <!-- Favicon -->
+
+    <link rel="icon"
+          href="assets/img/logo.jpg">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/responsive.css">
+
+    <link rel="stylesheet"
+          href="css/animations.css">
+
+</head>
+
+<body>
+<!-- =====================================================
+
+LOADER
+
+Pendiente:
+
+✔ Fade Out
+✔ Animación
+✔ GSAP
+
+====================================================== -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <img src="assets/img/cajita.jpg"
+             alt="Meraki">
+
+        <span>
+
+            HECHO CON EL ALMA
+
+        </span>
+
+    </div>
+
+</div>
+<!-- =====================================================
+
+HEADER
+
+Pendiente
+
+✔ Glass Effect
+
+✔ Cambio de color
+
+✔ Responsive
+
+✔ Menú hamburguesa
+
+====================================================== -->
+
+<header class="header">
+
+    <div class="container">
+
+        <a href="#hero"
+           class="logo">
+
+            <img src="assets/img/logo.jpg"
+                 alt="Meraki Cakes">
+
+        </a>
+
+        <nav class="navbar">
+
+            <ul>
+
+                <li>
+
+                    <a href="#hero">
+
+                        Inicio
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#about">
+
+                        Meraki
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#services">
+
+                        Servicios
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#gallery">
+
+                        Galería
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#contact">
+
+                        Contacto
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <a href="https://wa.me/51968463809"
+           target="_blank"
+           class="btn-whatsapp">
+
+            Cotizar
+
+        </a>
+
+        <div class="menu-mobile">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </div>
+
+    </div>
+
+</header>
+<!-- =====================================================
+
+HERO
+
+Versión 1
+
+Pendiente
+
+✔ Video
+
+✔ Parallax
+
+✔ GSAP
+
+✔ Scroll Animations
+
+====================================================== -->
+
+<section id="hero">
+
+    <img src="assets/img/hero.jpg"
+         class="hero-image"
+         alt="Meraki Cake's">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="subtitle">
+
+            EXPERIENCIAS DULCES
+
+        </span>
+
+        <h1>
+
+            MERAKI CAKE'S
+
+        </h1>
+
+        <h2>
+
+            Hecho con el alma.
+
+        </h2>
+
+        <p>
+
+            Cada creación nace de la pasión por convertir
+            momentos especiales en recuerdos inolvidables.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#gallery"
+               class="btn-primary">
+
+                Descubrir
+
+            </a>
+
+            <a href="https://wa.me/51968463809"
+               target="_blank"
+               class="btn-secondary">
+
+                Cotizar
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="scroll-indicator">
+
+        <span></span>
+
+    </div>
+
+</section>
+<!-- =====================================================
+
+TRANSICIÓN
+
+Se implementará una curva SVG para separar visualmente
+el Hero de la historia de Meraki.
+
+====================================================== -->
+
+<div class="hero-wave">
+
+    <svg viewBox="0 0 1440 120"
+         preserveAspectRatio="none">
+
+        <path
+            fill="#F8F5F1"
+            d="M0,64L80,74.7C160,85,320,107,480,106.7C640,107,800,85,960,80C1120,75,1280,85,1360,90.7L1440,96L1440,160L0,160Z">
+
+        </path>
+
+    </svg>
+
+</div>
+<!-- =====================================================
+
+ABOUT | NUESTRA HISTORIA
+
+Versión 2.0
+
+Pendiente
+
+✔ GSAP Scroll Animation
+✔ Contador de clientes
+✔ Imagen Parallax
+✔ Efecto Fade
+
+====================================================== -->
+
+<section id="about">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <!-- Imagen -->
+
+            <div class="about-image">
+
+                <img src="assets/img/hero.png"
+                     alt="Meraki Cakes">
+
+            </div>
+
+            <!-- Texto -->
+
+            <div class="about-content">
+
+                <span class="section-tag">
+
+                    NUESTRA ESENCIA
+
+                </span>
+
+                <h2>
+
+                    Más que postres,
+                    creamos emociones.
+
+                </h2>
+
+                <p>
+
+                    MERAKI es una palabra de origen griego que significa
+                    hacer las cosas con pasión, creatividad y dedicación,
+                    dejando una parte de uno mismo en cada creación.
+
+                </p>
+
+                <p>
+
+                    Esa filosofía inspira cada torta personalizada,
+                    desayuno corporativo y detalle que entregamos.
+                    Cada producto nace con un propósito:
+                    convertir momentos especiales en recuerdos
+                    inolvidables.
+
+                </p>
+
+                <div class="about-buttons">
+
+                    <a href="#services"
+                       class="btn-primary">
+
+                        Nuestros Servicios
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =====================================================
+
+QUOTE
+
+Pendiente
+
+✔ Fondo Parallax
+✔ Animación Scroll
+
+====================================================== -->
+
+<section class="quote-section">
+
+    <div class="container">
+
+        <h2>
+
+            "Cada celebración merece un detalle
+            hecho con el alma."
+
+        </h2>
+
+    </div>
+
+</section>
+<!-- =====================================================
+
+SERVICIOS
+
+Versión Premium
+
+Pendiente
+
+✔ Hover Premium
+
+✔ Zoom
+
+✔ GSAP
+
+====================================================== -->
+
+<section id="services">
+
+    <div class="container">
+
+        <span class="section-tag">
+
+            SERVICIOS
+
+        </span>
+
+        <h2>
+
+            Diseñamos experiencias para cada ocasión.
+
+        </h2>
+
+        <p class="section-description">
+
+            Cada producto refleja nuestra pasión por los detalles,
+            utilizando ingredientes de calidad y una presentación
+            pensada para sorprender.
+
+        </p>
+
+    </div>
+<div class="service-row">
+
+    <div class="service-image">
+
+        <img src="assets/img/torta.png"
+             alt="Tortas">
+
+    </div>
+
+    <div class="service-text">
+
+        <span>
+
+            01
+
+        </span>
+
+        <h3>
+
+            Tortas Personalizadas
+
+        </h3>
+
+        <p>
+
+            Diseños exclusivos para cumpleaños,
+            aniversarios, matrimonios y celebraciones
+            especiales.
+
+        </p>
+
+    </div>
+
+</div>
+<div class="service-row reverse">
+
+    <div class="service-image">
+
+        <img src="assets/img/desayuno.png"
+             alt="Desayunos">
+
+    </div>
+
+    <div class="service-text">
+
+        <span>
+
+            02
+
+        </span>
+
+        <h3>
+
+            Desayunos Corporativos
+
+        </h3>
+
+        <p>
+
+            Presentaciones elegantes para sorprender
+            colaboradores, clientes y equipos de trabajo.
+
+        </p>
+
+    </div>
+
+</div>
+<div class="service-row">
+
+    <div class="service-image">
+
+        <img src="assets/img/bocadito.png"
+             alt="Catering">
+
+    </div>
+
+    <div class="service-text">
+
+        <span>
+
+            03
+
+        </span>
+
+        <h3>
+
+            Catering Premium
+
+        </h3>
+
+        <p>
+
+            Bocaditos dulces y salados,
+            coffee break y experiencias gastronómicas
+            para eventos corporativos y sociales.
+
+        </p>
+
+    </div>
+
+</div>
+<div class="services-cta">
+
+    <a href="https://wa.me/51968463809"
+       target="_blank"
+       class="btn-primary">
+
+        Solicitar Cotización
+
+    </a>
+
+</div>
+
+</section>

@@ -1,0 +1,1147 @@
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MERAKI CAKE'S | Hecho con el alma</title>
+
+    <meta name="description"
+          content="Tortas personalizadas, desayunos corporativos, catering y experiencias dulces hechas con el alma.">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+/*======================================
+HEADER PREMIUM
+======================================*/
+
+.header{
+
+    position:fixed;
+
+    width:100%;
+
+    top:0;
+
+    left:0;
+
+    z-index:999;
+
+    transition:.45s ease;
+
+}
+
+.header .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:90px;
+
+}
+
+/* Glass Effect */
+
+.header::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,.03);
+
+    opacity:0;
+
+    transition:.45s;
+
+}
+
+/* cuando hace scroll */
+
+.header.active{
+
+    background:rgba(255,255,255,.94);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+}
+
+.header.active::before{
+
+    opacity:1;
+
+}
+
+.header.active .navbar a{
+
+    color:#222;
+
+}
+
+.header.active .logo img{
+
+    filter:none;
+
+}
+
+<!-- ===========================
+HERO
+============================ -->
+
+<section id="hero">
+
+    <img src="assets/img/hero.jpg"
+         class="hero-image"
+         alt="Meraki Cakes">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="subtitle">
+
+            EXPERIENCIAS DULCES
+
+        </span>
+
+        <h1>
+
+            MERAKI CAKE'S
+
+        </h1>
+
+        <h2>
+
+            Hecho con el alma.
+
+        </h2>
+
+        <p>
+
+            Creamos tortas, desayunos y experiencias que convierten
+            cualquier celebración en un recuerdo inolvidable.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#gallery"
+               class="btn-primary">
+
+                Ver Portafolio
+
+            </a>
+
+            <a href="https://wa.me/51968463809"
+               target="_blank"
+               class="btn-secondary">
+
+                Solicitar Cotización
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="scroll-down">
+
+        <span></span>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+ABOUT
+============================ -->
+
+<section id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image">
+
+            <img src="assets/img/about.jpg"
+                 alt="Meraki">
+
+        </div>
+
+        <div class="about-content">
+
+            <span class="section-tag">
+
+                NUESTRA ESENCIA
+
+            </span>
+
+            <h2>
+
+                ¿Qué significa MERAKI?
+
+            </h2>
+
+            <p>
+
+                Meraki es una palabra que representa hacer algo con pasión,
+                creatividad y dedicación, dejando una parte de uno mismo en
+                cada creación.
+
+            </p>
+
+            <p>
+
+                Esa filosofía inspira cada torta personalizada,
+                cada desayuno corporativo y cada detalle que
+                entregamos a nuestros clientes.
+
+            </p>
+
+            <a href="#services"
+               class="btn-primary">
+
+                Descubrir Servicios
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+SERVICIOS
+============================ -->
+
+<section id="services">
+
+    <div class="container">
+
+        <span class="section-tag">
+
+            SERVICIOS
+
+        </span>
+
+        <h2>
+
+            Creamos momentos inolvidables
+
+        </h2>
+
+        <div class="services-grid">
+
+            <article>
+
+                <img src="assets/img/torta.jpg"
+                     alt="Tortas">
+
+                <h3>
+
+                    Tortas Personalizadas
+
+                </h3>
+
+            </article>
+
+            <article>
+
+                <img src="assets/img/desayuno.jpg"
+                     alt="Desayunos">
+
+                <h3>
+
+                    Desayunos Corporativos
+
+                </h3>
+
+            </article>
+
+            <article>
+
+                <img src="assets/img/catering.jpg"
+                     alt="Catering">
+
+                <h3>
+
+                    Catering Premium
+
+                </h3>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="container">
+
+        <img src="assets/img/logo.jpg"
+             alt="Meraki">
+
+        <p>
+
+            Hecho con el alma. Creado para celebrar tus mejores momentos.
+
+        </p>
+
+        <small>
+
+            © 2026 MERAKI CAKE'S
+
+        </small>
+
+    </div>
+
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MERAKI CAKE'S | Hecho con el alma</title>
+
+    <meta name="description"
+          content="Tortas personalizadas, desayunos corporativos, catering y experiencias dulces hechas con el alma.">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+HEADER
+============================ -->
+
+<header class="header">
+
+    <div class="container">
+
+        <a href="#hero" class="logo">
+
+            <img src="assets/img/logo.jpg"
+                 alt="Meraki Cakes">
+
+        </a>
+
+        .navbar{
+
+    z-index:20;
+
+}
+
+.navbar ul{
+
+    display:flex;
+
+    gap:45px;
+
+}
+
+.navbar a{
+
+    color:white;
+
+    font-weight:500;
+
+    font-size:.95rem;
+
+    position:relative;
+
+    transition:.35s;
+
+}
+
+        <a href="https://wa.me/51968463809"
+           target="_blank"
+           class="btn-whatsapp">
+
+            Cotizar
+
+        </a>
+
+    </div>
+
+</header>
+
+<!-- ===========================
+HERO
+============================ -->
+
+<section id="hero">
+
+    <img src="assets/img/hero.jpg"
+         class="hero-image"
+         alt="Meraki Cakes">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="subtitle">
+
+            EXPERIENCIAS DULCES
+
+        </span>
+
+        <h1>
+
+            MERAKI CAKE'S
+
+        </h1>
+
+        <h2>
+
+            Hecho con el alma.
+
+        </h2>
+
+        <p>
+
+            Creamos tortas, desayunos y experiencias que convierten
+            cualquier celebración en un recuerdo inolvidable.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#gallery"
+               class="btn-primary">
+
+                Ver Portafolio
+
+            </a>
+
+            <a href="https://wa.me/51968463809"
+               target="_blank"
+               class="btn-secondary">
+
+                Solicitar Cotización
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="scroll-down">
+
+        <span></span>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+ABOUT
+============================ -->
+
+<section id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image">
+
+            <img src="assets/img/about.jpg"
+                 alt="Meraki">
+
+        </div>
+
+        <div class="about-content">
+
+            <span class="section-tag">
+
+                NUESTRA ESENCIA
+
+            </span>
+
+            <h2>
+
+                ¿Qué significa MERAKI?
+
+            </h2>
+
+            <p>
+
+                Meraki es una palabra que representa hacer algo con pasión,
+                creatividad y dedicación, dejando una parte de uno mismo en
+                cada creación.
+
+            </p>
+
+            <p>
+
+                Esa filosofía inspira cada torta personalizada,
+                cada desayuno corporativo y cada detalle que
+                entregamos a nuestros clientes.
+
+            </p>
+
+            <a href="#services"
+               class="btn-primary">
+
+                Descubrir Servicios
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+SERVICIOS
+============================ -->
+
+<section id="services">
+
+    <div class="container">
+
+        <span class="section-tag">
+
+            SERVICIOS
+
+        </span>
+
+        <h2>
+
+            Creamos momentos inolvidables
+
+        </h2>
+
+        <div class="services-grid">
+
+            <article>
+
+                <img src="assets/img/torta.jpg"
+                     alt="Tortas">
+
+                <h3>
+
+                    Tortas Personalizadas
+
+                </h3>
+
+            </article>
+
+            <article>
+
+                <img src="assets/img/desayuno.jpg"
+                     alt="Desayunos">
+
+                <h3>
+
+                    Desayunos Corporativos
+
+                </h3>
+
+            </article>
+
+            <article>
+
+                <img src="assets/img/catering.jpg"
+                     alt="Catering">
+
+                <h3>
+
+                    Catering Premium
+
+                </h3>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="container">
+
+        <img src="assets/img/logo.jpg"
+             alt="Meraki">
+
+        <p>
+
+            Hecho con el alma. Creado para celebrar tus mejores momentos.
+
+        </p>
+
+        <small>
+
+            © 2026 MERAKI CAKE'S
+
+        </small>
+
+    </div>
+
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
+/*=====================================================
+TIPOGRAFÍA
+======================================================*/
+
+h1{
+
+    font-family:var(--title);
+
+    font-size:6rem;
+
+    font-weight:600;
+
+    line-height:1;
+
+}
+
+h2{
+
+    font-family:var(--title);
+
+    font-size:3.5rem;
+
+    font-weight:600;
+
+    margin-bottom:30px;
+
+}
+
+h3{
+
+    font-family:var(--title);
+
+    font-size:2rem;
+
+    margin-top:25px;
+
+}
+
+p{
+
+    color:var(--color-text);
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+}
+
+.section-tag{
+
+    color:var(--color-primary);
+
+    text-transform:uppercase;
+
+    letter-spacing:5px;
+
+    display:block;
+
+    margin-bottom:18px;
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+}
+/*=====================================================
+HEADER
+======================================================*/
+
+.header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:999;
+
+    transition:.4s;
+
+}
+
+.header .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px 0;
+
+}
+
+.logo img{
+
+    width:170px;
+
+}
+.navbar ul{
+
+    display:flex;
+
+    gap:40px;
+
+}
+
+.navbar a{
+
+    color:white;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.navbar a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:#D7B37C;
+
+    transition:.35s;
+
+}
+
+.navbar a:hover::after{
+
+    width:100%;
+
+}
+
+.navbar a:hover{
+
+    color:#D7B37C;
+
+}
+.btn-whatsapp{
+
+    padding:16px 34px;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#222;
+
+    font-weight:600;
+
+    transition:.45s;
+
+    z-index:20;
+
+}
+
+.btn-whatsapp:hover{
+
+    background:#B07A4A;
+
+    color:white;
+
+    transform:translateY(-3px);
+
+}
+/*=====================================================
+HERO
+======================================================*/
+
+#hero{
+
+    position:relative;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+}
+.hero-image{
+
+    position:absolute;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transform:scale(1.08);
+
+    animation:heroZoom 18s linear infinite alternate;
+
+}
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+
+        rgba(0,0,0,.35),
+
+        rgba(0,0,0,.60)
+
+    );
+
+    z-index:2;
+
+}
+.hero-content{
+
+    position:relative;
+
+    z-index:5;
+
+    width:90%;
+
+    max-width:900px;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.subtitle{
+
+    display:block;
+
+    letter-spacing:10px;
+
+    color:#D8B98B;
+
+    margin-bottom:25px;
+
+}
+.hero-content h1{
+
+    font-size:6rem;
+
+    color:white;
+
+    margin-bottom:15px;
+
+}
+.hero-content h2{
+
+    color:white;
+
+    font-size:2rem;
+
+    font-weight:400;
+
+    margin-bottom:25px;
+
+}
+
+.hero-content p{
+
+    margin:auto;
+
+    max-width:650px;
+
+    color:white;
+
+    font-size:1.15rem;
+
+    line-height:2;
+
+}
+.hero-content{
+
+    position:relative;
+
+    z-index:20;
+
+    color:white;
+
+    text-align:center;
+
+    width:90%;
+
+    max-width:900px;
+
+}
+
+.subtitle{
+
+    display:block;
+
+    letter-spacing:8px;
+
+    margin-bottom:25px;
+
+    color:#F2D7A3;
+
+}
+
+.hero-content h2{
+
+    font-size:2.2rem;
+
+    margin-top:10px;
+
+    color:white;
+
+}
+
+.hero-content p{
+
+    color:white;
+
+    margin:35px auto;
+
+    max-width:650px;
+
+}
+.btn-primary{
+
+    background:var(--color-primary);
+
+    color:white;
+
+    padding:18px 40px;
+
+    border-radius:50px;
+
+    transition:.4s;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+.btn-secondary{
+
+    border:2px solid white;
+
+    padding:18px 40px;
+
+    border-radius:50px;
+
+    color:white;
+
+    transition:.4s;
+
+}
+
+.btn-secondary:hover{
+
+    background:white;
+
+    color:#111;
+
+}
+.btn-secondary{
+
+    border:2px solid white;
+
+    padding:18px 40px;
+
+    border-radius:50px;
+
+    color:white;
+
+    transition:.4s;
+
+}
+
+.btn-secondary:hover{
+
+    background:white;
+
+    color:#111;
+
+}
+/*=====================================================
+ABOUT
+======================================================*/
+
+.about-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:80px;
+
+    align-items:center;
+
+}
+
+.about-image img{
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.about-content .btn-primary{
+
+    display:inline-block;
+
+    margin-top:35px;
+
+}
+/*=====================================================
+SERVICIOS
+======================================================*/
+
+.services-grid{
+
+    margin-top:70px;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+.services-grid article{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    background:white;
+
+    box-shadow:var(--shadow);
+
+    transition:.4s;
+
+}
+
+.services-grid article:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.services-grid img{
+
+    height:320px;
+
+    object-fit:cover;
+
+}
+
+.services-grid h3{
+
+    padding:30px;
+
+    text-align:center;
+
+}
+@keyframes heroZoom{
+
+    from{
+
+        transform:scale(1.08);
+
+    }
+
+    to{
+
+        transform:scale(1.18);
+
+    }
+
+}

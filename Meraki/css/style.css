@@ -1,0 +1,798 @@
+/*==================================================
+MERAKI CAKE'S
+Variables Globales
+==================================================*/
+
+:root{
+
+    /* Colores corporativos */
+
+    --terracota:#B35A44;
+    --verde:#8D9471;
+    --crema:#FBF7F2;
+    --beige:#EEE4D4;
+    --dorado:#CFAE73;
+
+    /* Texto */
+
+    --texto:#494949;
+    --titulo:#2D2D2D;
+
+    /* Tipografías */
+
+    --title:'Cormorant Garamond',serif;
+    --text:'Poppins',sans-serif;
+
+    /* Extras */
+
+    --radius:18px;
+    --shadow:0 15px 40px rgba(0,0,0,.08);
+
+    --transition:.45s ease;
+
+    --container:1280px;
+
+}
+/*==================================================
+RESET
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:var(--text);
+
+    background:var(--crema);
+
+    color:var(--texto);
+
+    overflow-x:hidden;
+
+}
+
+{
+
+    width:100%;
+
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+/*==================================================
+IMÁGENES
+==================================================*/
+
+img{
+
+    max-width:100%;
+    height:auto;
+    display:block;
+
+}
+
+.container{
+
+    width:92%;
+
+    max-width:var(--container);
+
+    margin:auto;
+
+}
+/*==================================================
+LOGO
+==================================================*/
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    z-index:20;
+
+}
+
+.logo img{
+
+    width:140px;
+
+    height:auto;
+
+    object-fit:contain;
+
+    transition:.35s;
+
+}
+
+.header.active .logo img{
+
+    width:135px;
+
+}
+/*==================================================
+TIPOGRAFÍA
+==================================================*/
+
+h1{
+
+    font-family:var(--title);
+
+    font-size:6rem;
+
+    font-weight:700;
+
+    color:white;
+
+    line-height:1;
+
+}
+
+h2{
+
+    font-family:var(--title);
+
+    font-size:3.6rem;
+
+    color:var(--terracota);
+
+    margin-bottom:25px;
+
+}
+
+h3{
+
+    font-family:var(--title);
+
+    font-size:2rem;
+
+    color:var(--terracota);
+
+}
+
+p{
+
+    font-size:1.05rem;
+
+    line-height:1.9;
+
+    color:var(--texto);
+
+}
+
+.section-tag{
+
+    display:inline-block;
+
+    color:var(--verde);
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    margin-bottom:20px;
+
+}
+/*==================================================
+BOTONES
+==================================================*/
+
+.btn-primary{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:18px 42px;
+
+    background:var(--terracota);
+
+    color:white;
+
+    border-radius:50px;
+
+    transition:var(--transition);
+
+    font-weight:600;
+
+}
+
+.btn-primary:hover{
+
+    background:var(--dorado);
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.btn-secondary{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:18px 42px;
+
+    border:2px solid white;
+
+    color:white;
+
+    border-radius:50px;
+
+    transition:var(--transition);
+
+}
+
+.btn-secondary:hover{
+
+    background:white;
+
+    color:var(--terracota);
+
+}
+
+.btn-whatsapp{
+
+    padding:15px 34px;
+
+    border-radius:50px;
+
+    background:var(--terracota);
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.4s;
+
+    z-index:20;
+
+}
+
+.btn-whatsapp:hover{
+
+    background:var(--dorado);
+
+    transform:translateY(-3px);
+
+}
+#about{
+
+    background:var(--crema);
+
+}
+
+#services{
+
+    background:var(--beige);
+
+}
+
+#gallery{
+
+    background:var(--crema);
+
+}
+
+#testimonials{
+
+    background:var(--beige);
+
+}
+
+#contact{
+
+    background:linear-gradient(
+        var(--crema),
+        var(--beige)
+    );
+
+}
+/*==================================================
+HEADER
+==================================================*/
+
+.header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    background:rgba(179,90,68,.15);
+
+    backdrop-filter:blur(12px);
+
+    transition:.4s;
+
+}
+
+.header .container{
+
+    height:90px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+.menu-mobile{
+
+    display:none;
+
+    font-size:28px;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+.header.active{
+
+    background:rgba(251,247,242,.97);
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+/* Glass */
+
+.header::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,.08);
+
+    opacity:0;
+
+    transition:.4s;
+
+}
+
+.header.active{
+
+    background:rgba(251,247,242,.95);
+
+    box-shadow:0 8px 30px rgba(0,0,0,.08);
+
+}
+
+.header.active::before{
+
+    opacity:1;
+
+}
+
+/*==================================================
+LOADER
+==================================================*/
+
+#loader{
+
+    position:fixed;
+    inset:0;
+    background:var(--crema);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+.loader-content{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+
+}
+
+.loader-content img{
+
+    width:120px;
+    height:120px;
+    object-fit:contain;
+
+}
+
+.loader-content span{
+
+    color:var(--terracota);
+    letter-spacing:4px;
+    font-size:.9rem;
+    font-weight:600;
+
+}
+/*==================================================
+IMÁGENES DE SECCIONES
+==================================================*/
+
+.about-image img,
+.gallery img{
+
+    width:100%;
+    object-fit:cover;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+
+}
+
+/* Imagen del Hero */
+
+.hero-image{
+
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+}
+
+/* About */
+
+.about-image img{
+
+    max-width:520px;
+    margin:auto;
+
+}
+
+/* Servicios */
+
+.service-image{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+
+}
+
+.service-image img{
+
+    width:100%;
+    max-width:500px;
+    height:auto;
+    object-fit:contain;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+
+}
+
+/* Galería */
+
+.gallery img{
+
+    height:320px;
+
+}
+
+/* Footer */
+
+.footer-logo img{
+
+    width:170px;
+    margin:auto;
+
+}
+/*==================================================
+MENU
+==================================================*/
+
+.navbar ul{
+
+    display:flex;
+    align-items:center;
+    gap:40px;
+
+}
+
+.navbar ul li{
+
+    list-style:none;
+
+}
+
+.navbar ul li a{
+
+    color:#FFFFFF;
+    font-size:16px;
+    font-weight:600;
+    transition:.35s;
+    position:relative;
+
+}
+
+.navbar ul li a:hover{
+
+    color:var(--dorado);
+
+}
+
+.navbar ul li a::after{
+
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:var(--dorado);
+    transition:.35s;
+
+}
+
+.navbar ul li a:hover::after{
+
+    width:100%;
+
+}
+
+/* Cuando el header hace scroll */
+
+.header.active .navbar ul li a{
+
+    color:var(--titulo);
+
+}
+
+.header.active .navbar ul li a:hover{
+
+    color:var(--terracota);
+
+}
+/*==================================================
+ANIMACIÓN LOADER
+==================================================*/
+
+#loader{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transition:opacity .6s ease,
+               visibility .6s ease;
+
+}
+
+#loader.hidden{
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+#hero{
+
+    position:relative;
+    min-height:100vh;
+    overflow:hidden;
+
+}
+
+.hero-image{
+
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:1;
+
+}
+
+.overlay{
+
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    z-index:2;
+
+}
+
+.hero-content{
+
+    position:relative;
+    z-index:3;
+
+}
+/*==================================================
+CONTACTO
+==================================================*/
+
+#contact{
+
+    background:var(--crema);
+    padding:100px 0;
+
+}
+
+.contact-grid{
+
+    display:grid;
+    grid-template-columns:350px 1fr;
+    gap:70px;
+    align-items:center;
+    margin-top:50px;
+
+}
+
+.contact-photo{
+
+    text-align:center;
+
+}
+
+.contact-photo img{
+
+    width:280px;
+    height:280px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:8px solid white;
+
+    box-shadow:var(--shadow);
+
+    margin:auto;
+
+}
+
+.contact-info h3{
+
+    color:var(--terracota);
+    font-size:2rem;
+    margin-bottom:20px;
+
+}
+
+.contact-info p{
+
+    margin-bottom:30px;
+
+}
+
+.contact-item{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    margin-bottom:20px;
+
+    font-size:1.1rem;
+
+}
+
+.contact-item i{
+
+    width:45px;
+    height:45px;
+
+    background:var(--terracota);
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.contact-item a{
+
+    color:var(--texto);
+    font-weight:600;
+
+}
+
+.contact-item a:hover{
+
+    color:var(--terracota);
+
+}
+
+.contact-info .btn-primary{
+
+    margin-top:25px;
+
+}
+#hero{
+    position:relative;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    overflow:hidden;
+}
+
+.hero-image{
+    position:absolute;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    object-fit:cover;
+    z-index:1;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.45);
+    z-index:2;
+}
+
+.hero-content{
+    position:relative;
+    z-index:5;
+    max-width:850px;
+    color:white;
+}
+
+.hero-content h2{
+    color:white;
+}
+
+.hero-buttons{
+    margin-top:35px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
